@@ -35,7 +35,7 @@ Also you will have to import `BIND.h` and implement the `BNDDataController` prot
 #import "PersonsDataController.h"
 @implementation PersonsDataController
 
-- (void)updateWithContext:(id)context viewModelsHandler:(BNDViewModelsHandler)viewModelsHandler {
+- (void)updateWithContext:(id)context viewModelsHandler:(BNDViewModelsBlock)viewModelsHandler {
 
 }
 
